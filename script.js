@@ -1,5 +1,14 @@
-function firstChar(text) {
-  // your code here
+function indexOfIgnoreCase(s1, s2) {
+  const lowerS1 = s1.toLowerCase();
+  const lowerS2 = s2.toLowerCase();
+
+  for (let i = 0; i <= lowerS1.length - lowerS2.length; i++) {
+    if (lowerS1.slice(i, i + lowerS2.length) === lowerS2) {
+      return i;
+    }
+  }
+
+  return -1;
 }
 
 // Do not change the code below
